@@ -1,0 +1,6 @@
+failure_mode,failures,pct_of_failed_machines
+Heat Dissipation Failure (HDF),115,33.9
+Overstrain Failure (OSF),98,28.9
+Power Failure (PWF),95,28.0
+Tool Wear Failure (TWF),46,13.6
+Random Failure (RNF),1,0.3

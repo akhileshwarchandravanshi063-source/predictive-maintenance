@@ -1,0 +1,2 @@
+total_readings,total_failures,failure_rate_pct,avg_tool_wear_min,avg_torque_nm
+10000,339,3.39,108.0,40.0

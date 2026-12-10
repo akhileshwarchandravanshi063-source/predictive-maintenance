@@ -1,0 +1,6 @@
+failure_mode_code,failure_mode,failures,pct_of_failed_machines,model_recall_test
+HDF,Heat Dissipation,115,33.9,0.96
+OSF,Overstrain,98,28.9,1.0
+PWF,Power,95,28.0,1.0
+TWF,Tool Wear,46,13.6,0.0
+RNF,Random,1,0.3,

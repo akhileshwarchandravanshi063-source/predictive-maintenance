@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Generated database (rebuilt by src/load_to_sqlite.py)
+data/processed/maintenance.db

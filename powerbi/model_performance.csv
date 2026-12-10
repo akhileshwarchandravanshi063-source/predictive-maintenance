@@ -1,0 +1,9 @@
+metric,value,description
+Recall,0.824,Share of real failures caught
+Precision,0.966,Share of alarms that were real failures
+F1,0.889,Balance of recall and precision
+ROC-AUC,0.982,Ranking quality (1 = perfect)
+PR-AUC,0.895,Precision-recall area (baseline = 0.034)
+Failures caught,56.0,Out of 68 test failures
+False alarms,2.0,"Out of 1,932 healthy test readings"
+Alarm threshold,0.4,Probability at which an alarm is raised

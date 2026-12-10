@@ -1,0 +1,3 @@
+operating_zone,readings,pct_of_readings,failures,pct_of_failures,failure_rate_pct
+High torque + heavy wear,249,2.49,94,27.7,37.75
+All other conditions,9751,97.51,245,72.3,2.51

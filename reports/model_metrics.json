@@ -1,0 +1,125 @@
+{
+  "final_model": "Random Forest (engineered)",
+  "threshold": 0.4,
+  "features": [
+    "air_temp_k",
+    "process_temp_k",
+    "rotational_speed_rpm",
+    "torque_nm",
+    "tool_wear_min",
+    "temp_diff_k",
+    "power_w",
+    "strain_nm_min",
+    "type_L",
+    "type_M",
+    "type_H"
+  ],
+  "cv_results_default_threshold": [
+    {
+      "model": "Logistic Regression",
+      "recall": 0.841,
+      "precision": 0.162,
+      "f1": 0.271,
+      "pr_auc": 0.459,
+      "roc_auc": 0.923
+    },
+    {
+      "model": "Random Forest (raw sensors)",
+      "recall": 0.498,
+      "precision": 0.889,
+      "f1": 0.637,
+      "pr_auc": 0.775,
+      "roc_auc": 0.966
+    },
+    {
+      "model": "Random Forest (engineered)",
+      "recall": 0.815,
+      "precision": 0.978,
+      "f1": 0.889,
+      "pr_auc": 0.9,
+      "roc_auc": 0.982
+    },
+    {
+      "model": "Random Forest + SMOTE",
+      "recall": 0.841,
+      "precision": 0.707,
+      "f1": 0.768,
+      "pr_auc": 0.858,
+      "roc_auc": 0.978
+    }
+  ],
+  "tuned_thresholds_oof": [
+    {
+      "model": "Random Forest (engineered)",
+      "threshold": 0.4,
+      "recall": 0.834,
+      "precision": 0.958,
+      "f2": 0.856
+    },
+    {
+      "model": "Random Forest + SMOTE",
+      "threshold": 0.5,
+      "recall": 0.841,
+      "precision": 0.706,
+      "f2": 0.81
+    }
+  ],
+  "test_metrics": {
+    "model": "Random Forest (engineered)",
+    "threshold": 0.4,
+    "recall": 0.824,
+    "precision": 0.966,
+    "f1": 0.889,
+    "f2": 0.848,
+    "roc_auc": 0.982,
+    "pr_auc": 0.895,
+    "test_failures": 68,
+    "failures_caught": 56,
+    "false_alarms": 2
+  },
+  "recall_by_failure_mode_test": [
+    {
+      "failure_mode": "HDF",
+      "failures": 28,
+      "caught": 27,
+      "recall": 0.96
+    },
+    {
+      "failure_mode": "Multiple",
+      "failures": 2,
+      "caught": 2,
+      "recall": 1.0
+    },
+    {
+      "failure_mode": "OSF",
+      "failures": 15,
+      "caught": 15,
+      "recall": 1.0
+    },
+    {
+      "failure_mode": "PWF",
+      "failures": 12,
+      "caught": 12,
+      "recall": 1.0
+    },
+    {
+      "failure_mode": "TWF",
+      "failures": 9,
+      "caught": 0,
+      "recall": 0.0
+    },
+    {
+      "failure_mode": "Unlabelled",
+      "failures": 2,
+      "caught": 0,
+      "recall": 0.0
+    }
+  ],
+  "top_features": [
+    "rotational_speed_rpm",
+    "temp_diff_k",
+    "strain_nm_min",
+    "power_w",
+    "tool_wear_min"
+  ]
+}

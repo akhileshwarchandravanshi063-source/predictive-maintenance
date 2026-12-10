@@ -1,0 +1,5 @@
+issue,row_count
+"failure flagged, no mode recorded",9
+"mode recorded, no failure flagged",18
+more than one failure mode,24
+duplicate udi,0

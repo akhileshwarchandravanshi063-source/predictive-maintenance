@@ -1,0 +1,7 @@
+condition_group,readings,avg_air_temp_k,avg_temp_diff_k,avg_speed_rpm,avg_torque_nm,avg_tool_wear_min
+No failure,9661,300.0,10.02,1540.0,39.6,107.0
+HDF,115,302.6,8.23,1337.0,53.2,107.0
+PWF,91,300.0,9.94,1783.0,47.7,101.0
+OSF,78,299.9,10.18,1354.0,56.9,208.0
+TWF,46,300.3,9.87,1566.0,37.8,216.0
+Unlabelled failure,9,300.3,9.87,1508.0,41.7,117.0
