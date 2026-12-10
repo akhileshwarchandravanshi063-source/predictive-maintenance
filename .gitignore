@@ -10,3 +10,6 @@ venv/
 
 # Generated database (rebuilt by src/load_to_sqlite.py)
 data/processed/maintenance.db
+
+# Personal notes, not published
+BUILD_GUIDE.md
